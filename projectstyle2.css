@@ -1,0 +1,288 @@
+body {
+  margin: 0%;
+  background-color: black;
+}
+
+.logo {
+  width: 120px;
+  padding: 1rem;
+  color: #e50914;
+  fill: "#e50914";
+}
+
+.sign-btn {
+  color: white;
+  background-color: #e50914;
+  border-radius: 5px;
+  padding: 0 1rem 0 1rem;
+  border: none;
+  width: 80px;
+  height: 30px;
+}
+
+.logo-2 {
+  display: flex;
+  justify-content: space-between;
+  padding: 3rem 3rem 0 3rem;
+}
+
+.hero {
+  background-image: url("images/ChatGPT\ Image\ Feb\ 2\,\ 2026\,\ 06_37_54\ PM.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+}
+
+.paragraph-1 {
+  color: white;
+  font-family: "Segoe UI";
+  display: flex;
+  justify-content: center;
+  font-size: 29px;
+}
+
+.paragraph-2 {
+  color: white;
+  font-family: "Segoe UI";
+  display: flex;
+  justify-content: center;
+}
+
+.email {
+  background-color: #121110;
+  border: 1px solid #5e5e5f;
+  padding: 1rem 0 1rem 1rem;
+  width: 300px;
+  border-radius: 7px;
+  color: white;
+}
+
+.btn-2 {
+  color: white;
+  background-color: #e50914;
+  border-radius: 5px;
+  padding: 0 1rem 0 1rem;
+  border: none;
+  height: 45px;
+  width: 165px;
+}
+
+.f2 {
+  display: flex;
+  justify-content: center;
+}
+
+.trending-section {
+  position: relative;
+  width: 100%;
+  height: 140px;
+  background: linear-gradient(to bottom, #0f1738 0%, #000000 70%);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.text-3 {
+  color: white;
+  font-size: 22px;
+  font-family: "Segoe UI", sans-serif;
+  font-weight: 600;
+  padding-left: 1.5rem;
+  z-index: 2;
+}
+
+.carousel {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 10px;
+}
+
+.carousel::-webkit-scrollbar {
+  display: none; /* hide scrollbar */
+}
+
+.item img {
+  width: 180px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.heading-two {
+  color: white;
+  font-family: Helvetica, sans-serif;
+  display: flex;
+  padding: 0px 0px 0px 100px;
+}
+
+.tv {
+  background-color: #1a2041;
+  width: 230px;
+  height: 280px;
+  border-radius: 10px;
+}
+.heading-three {
+  color: white;
+  font-family: Helvetica, sans-serif;
+  padding: 15px 0px 0px 10px;
+}
+
+.para {
+  color: #d2d3e2;
+  font-family: Helvetica, sans-serif;
+  padding: 7px 10px 0px 10px;
+}
+
+.explore {
+  display: flex;
+  gap: 13px;
+  padding: 0px 0px 0px 120px;
+}
+
+.img-c {
+  height: 100px;
+  width: 100px;
+  padding: 0px 0px 0px 120px;
+}
+.img-d {
+  height: 60px;
+  width: 80px;
+  padding: 0px 0px 0px 140px;
+}
+
+.img-s {
+  height: 85px;
+  width: 100px;
+  padding: 0px 0px 0px 130px;
+}
+
+.img-t {
+  height: 100px;
+  width: 100px;
+  padding: 30px 0px 0px 130px;
+}
+
+.fre-questions {
+  width: 80%;
+  margin: auto;
+}
+
+.question {
+  color: white;
+  font-family: Helvetica, sans-serif;
+}
+.plus {
+  color: white;
+}
+
+.content {
+  display: flex;
+  justify-content: space-between;
+}
+
+.netflix {
+  color: white;
+  font-family: Helvetica, sans-serif;
+  background-color: #414141;
+  padding: 1.5rem;
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.banner {
+  display: flex;
+  flex-direction: column;
+}
+
+.paragraph-3 {
+  color: white;
+  font-family: Helvetica;
+  display: flex;
+  justify-content: center;
+}
+
+.email-1 {
+  background-color: #121110;
+  border: 1px solid #5e5e5f;
+  padding: 1rem 0 1rem 1rem;
+  width: 550px;
+  border-radius: 7px;
+  color: white;
+}
+
+.paragraph-4 {
+  color: #b3adad;
+  padding: 1rem 0px 0px 200px;
+}
+
+.link-1 {
+  color: #b3adad;
+}
+
+.row-1 {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.row-2 {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.row-3 {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.linker {
+  padding: 30px 0px 0px 0px;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.language-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  border: 2px solid #aaa;
+  border-radius: 8px;
+  padding: 8px 12px;
+  background-color: #111;
+  height: 25px;
+  width: 70px;
+}
+
+.icon {
+  color: white;
+  margin-right: 8px;
+}
+
+.language-select {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 16px;
+  outline: none;
+  appearance: none;
+  cursor: pointer;
+}
+
+.language-box::after {
+  content: "▼";
+  color: white;
+  font-size: 10px;
+  margin-left: 8px;
+}
+
+.n {
+  color: #b3b3b3;
+  font-family: Helvetica;
+  padding: 0px 0px 0px 100px;
+}
